@@ -12,7 +12,8 @@ A simple, interactive image gallery created with HTML and CSS. Features a marque
 
 ## Preview
 
-![Image Gallery Preview](gallery%201.webp)
+![Image Gallery Preview](![Uploading image.png…]()
+)
 
 ## Files
 
