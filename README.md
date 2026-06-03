@@ -1,4 +1,4 @@
-# Image Gallery 2
+# Image Gallery 
 
 A simple, interactive image gallery created with HTML and CSS. Features a marquee-style scrolling effect with image cards that expand on hover.
 
@@ -6,14 +6,8 @@ A simple, interactive image gallery created with HTML and CSS. Features a marque
 
 - Responsive design
 - Image cards that expand on hover
-- Continuous marquee scrolling effect
 - Pure HTML/CSS implementation (no JavaScript required)
 - Image gallery with various themes (nature, work, travel, etc.)
-
-## Preview
-
-![Image Gallery Preview](![Uploading image.png…]()
-)
 
 ## Files
 
